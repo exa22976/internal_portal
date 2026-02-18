@@ -1,0 +1,14 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* 要件定義に基づくコーポレートカラー [cite: 47, 48] */
+  --color-primary: #22ac38;   /* 主色：緑  */
+  --color-secondary: #1d2088; /* 副色：紺  */
+  
+  /* 補助的な色（UIの視認性向上のため） */
+  --color-bg-light: #f8fafc;
+  --color-text-main: #1a1a1a;
+}
